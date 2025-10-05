@@ -66,12 +66,14 @@ We will need to host a central server to process the data from the Raspberry Pi 
 Apart of the Central server we will need to outline how we will process the data in detail. 
 
 
+<br>
+
 ### **Pretest:** <br>
 We will explain how we setup the mock environment used for testing the device. We will have set up vulnerabilities for the device to detect. 
 
 
 
-
+<br>
 
 ### **Vulnerability Scanning & Scoring** <br>
 The Central server will process the collected data with known vulnerability source. The sources we will be using are outlined below 
@@ -81,13 +83,12 @@ The Central server will process the collected data with known vulnerability sour
 * NVD (National Vulnerability Database)
 * EPSS (Exploit Prediction Scoring System)
 
+<br>
 
 ### **Risk Model** <br>
 Here we will outline our risk model and how we calculate the final risk score
 
-
+<br>
 
 ### **Testing** <br>
 Here we will outline how we will test for false positives and ensuring accuracy for things like service detection and fingerprinting. Another mock test environment may be needed for this.  
-
-
