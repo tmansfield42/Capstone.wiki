@@ -1,6 +1,6 @@
 ### Draft of Methodology & Experiments
 
-This Capstone focuses on creating and implementing a portable, automated cyber risk assessment device built on a Raspberry Pi. The device will collect relevant information about a businesses network and IoT architecture, as such we must test out the device on a similar network. We also will need to create a Risk Model to calculate the final risk score. 
+This Capstone focuses on creating and implementing a portable, automated cyber risk assessment device built on a Raspberry Pi. The device will collect relevant information about a businesses network and IoT architecture, as such we must test out the device on a similar network. The data collected form the Raspberry Pi Probe will also need to be sent to our Central Server along with being displayed on our own Web Dashboard. We also will need to create a Risk Model to calculate the final risk score. 
 The following sections will be a model to the methodology and filled during progress reports.
 
 ***
@@ -25,16 +25,34 @@ We will need to setup a mock environment to simulate a small-to-medium business 
 <br>
 
 **Raspberry Pi Probe:** <br>
+The goal of the Raspberry Pi Probe is to execute scans, gather host/service data, and to encrypt and send results to a central server for processing. 
 Outlined here will be what is needed for our Raspberry Pi Probe, along the setup and software we used. 
 
 
 * **Hardware:** Raspberry Pi 5 (16gb RAM) 
-* **Software:** Nmap, Masscan, Wireshark (Network & Port discovery)
+* **Software:** Nmap, Masscan, Wireshark (Network & Port discovery)<br>
+* Python 3.x (Custom scripts data collection & encryption) 
+
 
     
 
 
 <br>
+
+
+**Central Server (Backend)
+We will need to host a central server to process the data from the Raspberry Pi Probe. Here we will outline how we will process that data and how we will setup this server.
+
+**OS:** Ubuntu Server 22.04 LTS <br>
+**Services:**
+* Flask/FastAPI backend for receiving data from Pi probes.
+* PostgreSQL database for storing scan results and vulnerability matches.
+* Automated scripts to query NVD, OSV, and EPSS APIs.
+* Report generation (PDF/HTML).
+
+
+
+
 
 **Pretest:** <br>
 We will explain how we setup the mock environment used for testing the device. We will have set up vulnerabilities for the device to detect. 
