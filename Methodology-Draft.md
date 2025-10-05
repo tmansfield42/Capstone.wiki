@@ -5,19 +5,36 @@ The following sections will be a model to the methodology and filled during prog
 
 ***
 
-**Experimental Environment** We will need to setup a mock environment to simulate a small-to-medium business (SMB) network with common real-world assets, misconfigurations, and IoT devices. Here we will outline what is needed for this 
+**Experimental Environment** <br>
+We will need to setup a mock environment to simulate a small-to-medium business (SMB) network with common real-world assets, misconfigurations, and IoT devices. Here we will outline what is needed for this 
 
-x 1 Windows Workstation
+* 1 Windows Workstation
 
-x 1 Linux Host
+* 1 Linux Host 
 
-x 1 Business grade Router 
+* 1 Business grade Router 
 
-x 1 Network Switch 
+* 1 Network Switch 
 
-x 1 NAS/SMD Share (File Server) 
+* Web Server (Apache/Nginx) 
 
-x IoT devices (camera,etc)
+* 1 NAS/SMD Share (File Server) 
+
+* IoT devices (camera,etc)
+
+<br>
+
+**Raspberry Pi Probe:** <br>
+Outlined here will be what is needed for our Raspberry Pi Probe, along the setup and software we used. 
+
+
+* **Hardware:** Raspberry Pi 5 (16gb RAM) 
+* **Software:** Nmap, Masscan, Wireshark (Network & Port discovery)
+
+    
+
+
+<br>
 
 **Pretest:** <br>
 We will explain how we setup the mock environment used for testing the device. We will have set up vulnerabilities for the device to detect. 
@@ -36,6 +53,7 @@ The Raspberry Pi probe will preform both passive and active reconnaissance using
 
 *  **TLS & Certificate Analysis** 
 
+
 <br>
 
 
@@ -43,13 +61,9 @@ The Raspberry Pi probe will preform both passive and active reconnaissance using
 The Raspberry Pi will process the collected data with known vulnerability source. The sources we will be using are outlined below 
 
 * ExploitDB
-
 * OSV (Open Source Vulnerability Database)
-
 * NVD (National Vulnerability Database)
-
 * EPSS (Exploit Prediction Scoring System)
-
 
 
 **Risk Model** <br>
