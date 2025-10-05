@@ -1,6 +1,6 @@
 **Group: Michael Mansfield, Louis Mattiolo**
 
-# Topic Selection
+# Topic Statement
 
 ### **Problem:** 
 Cybercrime causes a significant amount of insurance claims, with some individual claims rising to nearly $500,000,000. Companies who pay out these claims need a way to determine the likelihood that they’ll have to pay a cyber insurance claim.
