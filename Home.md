@@ -1,8 +1,8 @@
 # Michael Mansfield & Louis Mattiolo's Capstone Wiki
 
 
-## Capstone Topic Ideas
-[Topic Statement](https://docs.google.com/document/d/1HcctHuAFb2J97yi7wMLYA8TKx0_govqimGMMBqEHiWg/edit?usp=sharing)
+## Capstone Topic Idea
+[Topic Statement](https://github.com/tmansfield42/Capstone/wiki/Topic-Statement)
 
 
 
