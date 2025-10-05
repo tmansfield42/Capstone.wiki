@@ -4,8 +4,8 @@ Michael Mansfield & Louis Mattiolo <br>
 
 
 Below is our survey of similar major works that match the product we are designing. We plan to use a raspberry pi which would act as a deployable risk assessment which detects a company's exposure to certain vulnerabilities. It will provide automated visual reports for non-technical users to assist in determining a policy holder’s cyber risk. Generally, the way that people in the past have done this is through two ways; deploying agents that run scans inside an organization to assess things like assets and unpatched CVEs. The other way is by using external services that basically guess a client’s cybersecurity posture through externally visible means. There are certain vendors that do this and also provide things like risk scores and reports for insurance companies. <br>
-<br>
-<br>
+
+***
 
 
 ### **SAFE Security (SAFEInside / SAFE One)** <br>
