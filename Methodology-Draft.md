@@ -1,11 +1,53 @@
-## Overview
+### Draft of Methodology & Experiments
 
-This Capstone focuses on creating and implementing a portable, automated cyber risk assessment device built on a Raspberry Pi. The device will collect relevant information about a businesses network and IoT architecture, as such we must test out the device on a similar network. 
+This Capstone focuses on creating and implementing a portable, automated cyber risk assessment device built on a Raspberry Pi. The device will collect relevant information about a businesses network and IoT architecture, as such we must test out the device on a similar network. We also will need to create a Risk Model to calculate the final risk score. 
 The following sections will be a model to the methodology and filled during progress reports.
 
+***
 
 
 
-Pretest:
-We will explain how we setup the mock environment used for testing the device. 
+**Experimental Environment** We will need to setup a mock environment to simulate a basic network of a bu 
+
+**Pretest:** <br>
+We will explain how we setup the mock environment used for testing the device. We will have set up vulnerabilities for the device to detect. 
+
+
+**Data Collection** <br>
+The Raspberry Pi probe will preform both passive and active reconnaissance using open-source tools and custom scripts. Here we will explain our key collection tasks along with the tools we are using.
+
+* **Active Ports & Running Services**
+
+* **Version Fingerprints** 
+
+* **IoT Device Detection** 
+
+* **Authentication Testing**
+
+*  **TLS & Certificate Analysis** 
+
+<br>
+
+
+**Vulnerability Scanning & Scoring** <br>
+The Raspberry Pi will process the collected data with known vulnerability source. The sources we will be using are outlined below 
+
+* ExploitDB
+
+* OSV (Open Source Vulnerability Database)
+
+* NVD (National Vulnerability Database)
+
+* EPSS (Exploit Prediction Scoring System)
+
+
+
+**Risk Model** <br>
+For our risk model we ingest the OFAC SDN list, then format the data to be transferred to an SQL or postgres database.  Here we will outline our risk model and how we calculate the final risk score
+
+
+
+**Testing** <br>
+Here we will outline how we will test for false positives and ensuring accuracy for things like service detection and fingerprinting. Another mock test environment may be needed for this.  
+
 
