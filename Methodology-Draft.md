@@ -5,9 +5,19 @@ The following sections will be a model to the methodology and filled during prog
 
 ***
 
+**Experimental Environment** We will need to setup a mock environment to simulate a small-to-medium business (SMB) network with common real-world assets, misconfigurations, and IoT devices. Here we will outline what is needed for this 
 
+x 1 Windows Workstation
 
-**Experimental Environment** We will need to setup a mock environment to simulate a basic network of a bu 
+x 1 Linux Host
+
+x 1 Business grade Router 
+
+x 1 Network Switch 
+
+x 1 NAS/SMD Share (File Server) 
+
+x IoT devices (camera,etc)
 
 **Pretest:** <br>
 We will explain how we setup the mock environment used for testing the device. We will have set up vulnerabilities for the device to detect. 
@@ -43,7 +53,7 @@ The Raspberry Pi will process the collected data with known vulnerability source
 
 
 **Risk Model** <br>
-For our risk model we ingest the OFAC SDN list, then format the data to be transferred to an SQL or postgres database.  Here we will outline our risk model and how we calculate the final risk score
+Here we will outline our risk model and how we calculate the final risk score
 
 
 
