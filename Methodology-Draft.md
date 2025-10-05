@@ -77,13 +77,10 @@ We will later update this to specify exactly how we will be processing the colle
 ### **Creation of Risk Report** <br>
 Once all the risks are accounted for the Central Server will create an automated vulnerability report documenting specific vulnerabilities the Probe believes the network is susceptible to. The first few pages of the document will be an easy readable "at a glace" page that can be easily understood by non-technical users. Below we will outline how we create this report and how we ensure it's accuracy.
 
-
 <br>
 
 ### **Risk Model** <br>
 Here we will outline our risk model and how we calculate the final risk score
-
-<br>
 
 
 ### **Pretest:** <br>
