@@ -1,6 +1,6 @@
 ## Draft of Methodology & Experiments
 
-This Capstone focuses on creating and implementing a portable, automated cyber risk assessment device built on a Raspberry Pi for cyber insurance companies. The device will collect relevant information about a businesses network and IoT architecture, as such we must test out the device on a similar network. The data collected form the Raspberry Pi Probe will also need to be sent to our Central Server along with being displayed on our own Web Dashboard. We also will need to create a Risk Model to calculate the final risk score. 
+This Capstone focuses on creating and implementing a portable, automated cyber risk assessment device built on a Raspberry Pi for cyber insurance companies. The device will collect relevant information about a businesses network and IoT architecture, as such we must test out the device on a similar network. The data collected from the Raspberry Pi Probe will also need to be sent to our Central Server along with being displayed on our own Web Dashboard. We also will need to create a Risk Model to calculate the final risk score. 
 The following sections will be a model to the methodology and will be updated during progress reports.
 
 ***
