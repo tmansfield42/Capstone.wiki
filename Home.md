@@ -8,7 +8,7 @@
 
 
 ## Literature Review
-[Literature Review](https://github.com/tmansfield42/Capstone/wiki/Methodology-Draft)
+[Literature Review](https://github.com/tmansfield42/Capstone/wiki/Literature-Review)
 
 
 
