@@ -1,10 +1,14 @@
-For our preliminary work, we need to outline potential costs for our capstone project and begin setting up the raspberry pi. 
+# Week 1 
+
+For our preliminary work, we need to outline potential costs for our capstone project and begin setting up the raspberry pi:
 
 
 - Installed nmap, masscan, wireshark 
 - Tested a basic network scan on nmap's test site (scanme.nmap.org)
 - Planned local network (see image below)
 - Other configuration changes such as hostname.
+
+![alt](https://github.com/tmansfield42/Capstone/blob/main/networkmapcapstone.png)
 
 
 Next week, we should plan on creating a prototype environment just to imitate processes we expect. An example of this might be the transferring of data from rasberry pi to the central server. 
