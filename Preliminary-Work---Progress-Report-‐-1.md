@@ -5,7 +5,9 @@ Here are the items with the cost and attached link:
 
 | Item | Cost | Link |
 |----------|------|------|
-| bilbo | Rivendell107 | http | 
-| bilbo | Rivendell107 | http | 
-| bilbo | Rivendell107 | http | 
-| bilbo | Rivendell107 | http | 
+| bilbo | $10 | http | 
+| | |
+| | |
+| | |
+| | |
+| | |
