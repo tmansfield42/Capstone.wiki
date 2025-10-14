@@ -5,7 +5,7 @@ Here are the items with the cost and attached link:
 
 | Item | Cost | Link |
 |----------|------|------|
-| bilbo | $10 | http | 
+| Wi-Fi Camera | $12.89 | [amazon](https://a.co/d/6KVoO8E)| 
 | | |
 | | |
 | | |
