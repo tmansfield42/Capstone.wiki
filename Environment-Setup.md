@@ -105,35 +105,11 @@ this is where scripts on the raspberry pi will go
 <li>Copy the entire <code>Apache24</code> folder to <code>C:\</code> (root of C: drive)</li>
 <li>Your path should be: <code>C:\Apache24</code></li>
 </ol>
-<h4>Step 3: Configure Apache</h4>
-<p>Edit the configuration file:</p>
-<pre><code>C:\Apache24\conf\httpd.conf
-</code></pre>
-<p>Find and verify these settings:</p>
-<pre><code class="language-apache"># Server root
-Define SRVROOT "C:/Apache24"
-ServerRoot "${SRVROOT}"
-
-# Listen on port 80
-Listen 80
-
-# Document root
-DocumentRoot "${SRVROOT}/htdocs"
-&lt;Directory "${SRVROOT}/htdocs"&gt;
-    Options Indexes FollowSymLinks
-    AllowOverride None
-    Require all granted
-&lt;/Directory&gt;
-</code></pre>
-<h4>Step 4: Install Apache as a Service</h4>
+<h4>Step 3: Install Apache as a Service</h4>
 <ol>
 <li>
 <p>Open <strong>Command Prompt as Administrator</strong></p>
-<ul>
-<li>Press <code>Win + X</code></li>
-<li>Select "Command Prompt (Admin)" or "Windows PowerShell (Admin)"</li>
-</ul>
-</li>
+
 <li>
 <p>Navigate to Apache bin directory:</p>
 </li>
@@ -146,89 +122,18 @@ DocumentRoot "${SRVROOT}/htdocs"
 <pre><code class="language-cmd">httpd.exe -k install
 </code></pre>
 <p>You should see: <code>Installing the 'Apache2.4' service</code></p>
-<h4>Step 5: Start Apache Service</h4>
+<h4>Step 4: Start Apache Service</h4>
 <p>Start Apache:</p>
-<pre><code class="language-cmd">httpd.exe -k start
+<pre><code class="language-cmd">httpd.exe
 </code></pre>
-<p>Alternatively, use Windows Services:</p>
-<pre><code class="language-cmd">net start Apache2.4
-</code></pre>
-<h4>Step 6: Verify Installation</h4>
+
+<h4>Step 5: Verify Installation</h4>
 <p>Open a web browser and navigate to:</p>
 <pre><code>http://localhost
 </code></pre>
-<p>or from another machine:</p>
-<pre><code>http://192.168.1.143
-</code></pre>
-<p>You should see the default Apache welcome page: <strong>"It works!"</strong></p>
-<h3>Apache Service Management</h3>
-<h4>Using Command Line</h4>
-<pre><code class="language-cmd"># Start Apache
-httpd.exe -k start
 
-# Stop Apache
-httpd.exe -k stop
 
-# Restart Apache
-httpd.exe -k restart
 
-# Uninstall service (if needed)
-httpd.exe -k uninstall
-</code></pre>
-<h4>Using Windows Services</h4>
-<pre><code class="language-cmd"># Start service
-net start Apache2.4
-
-# Stop service
-net stop Apache2.4
-
-# Check service status
-sc query Apache2.4
-</code></pre>
-<h3>Basic Apache Configuration</h3>
-<h4>Setting Up Your Website</h4>
-<ol>
-<li>
-<p>Place your HTML files in:</p>
-<pre><code>C:\Apache24\htdocs\
-</code></pre>
-</li>
-<li>
-<p>Example <code>index.html</code>:</p>
-</li>
-</ol>
-<pre><code class="language-html">&lt;!DOCTYPE html&gt;
-&lt;html&gt;
-&lt;head&gt;
-    &lt;title&gt;My Web Server&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
-    &lt;h1&gt;Welcome to 192.168.1.143&lt;/h1&gt;
-    &lt;p&gt;Apache HTTP Server 2.4.23 on Windows 8&lt;/p&gt;
-&lt;/body&gt;
-&lt;/html&gt;
-</code></pre>
-<h4>Viewing Apache Logs</h4>
-<p>Error log:</p>
-<pre><code>C:\Apache24\logs\error.log
-</code></pre>
-<p>Access log:</p>
-<pre><code>C:\Apache24\logs\access.log
-</code></pre>
-<h3>Windows Firewall Configuration</h3>
-<p>If you can't access Apache from other machines, allow port 80:</p>
-<ol>
-<li>Open <strong>Windows Firewall with Advanced Security</strong></li>
-<li>Click <strong>Inbound Rules</strong> → <strong>New Rule</strong></li>
-<li>Select <strong>Port</strong> → <strong>Next</strong></li>
-<li>Select <strong>TCP</strong> and enter <strong>80</strong> → <strong>Next</strong></li>
-<li>Select <strong>Allow the connection</strong> → <strong>Next</strong></li>
-<li>Apply to all profiles → <strong>Next</strong></li>
-<li>Name it "Apache HTTP" → <strong>Finish</strong></li>
-</ol>
-<p>Or use Command Prompt (Admin):</p>
-<pre><code class="language-cmd">netsh advfirewall firewall add rule name="Apache HTTP" dir=in action=allow protocol=TCP localport=80
-</code></pre>
 <hr>
 <h2>Router Configuration</h2>
 <h3>Basic Information</h3>
@@ -1059,189 +964,9 @@ netsh advfirewall firewall add rule name="Apache HTTP" dir=in action=allow proto
 
 ---
 
-## Router Configuration
 
-### Basic Information
 
-- **Network Type:** Open (No authentication required)
-- **Configuration:** Default factory settings
-- **Subnet:** 192.168.1.0/24
-- **SSID:** Default or unencrypted
 
-### Typical Default Settings
-
-```
-Gateway: 192.168.1.1
-Subnet Mask: 255.255.255.0
-DHCP Range: 192.168.1.100 - 192.168.1.254
-DNS: Automatic (ISP provided)
-Security: Open/None
-```
-
-### Access Router Admin
-
-Most routers use one of these addresses:
-- `http://192.168.1.1`
-- `http://192.168.0.1`
-
-Default credentials (common):
-- Username: `admin`
-- Password: `admin` or `password` or blank
-
-> **⚠️ Security Warning:** Open networks are vulnerable to unauthorized access. Consider implementing WPA2/WPA3 encryption for production environments.
-
----
-
-## Troubleshooting
-
-### Common Issues and Solutions
-
-#### Cannot Access Apache from Raspberry Pi
-
-**Problem:** Can't reach `http://192.168.1.143` from Raspberry Pi
-
-**Solutions:**
-
-1. Verify Windows machine is on:
-   ```bash
-   ping 192.168.1.143
-   ```
-
-2. Check if Apache is running on Windows:
-   ```cmd
-   netstat -ano | findstr :80
-   ```
-
-3. Verify firewall rules allow port 80
-
-4. Test from Windows itself:
-   ```
-   http://localhost
-   ```
-
-#### Raspberry Pi Can't Scan Network
-
-**Problem:** nmap commands fail or return no results
-
-**Solutions:**
-
-1. Run with sudo:
-   ```bash
-   sudo nmap -sn 192.168.1.0/24
-   ```
-
-2. Check network connectivity:
-   ```bash
-   ping 192.168.1.1
-   ip addr show
-   ```
-
-3. Verify you're on correct network:
-   ```bash
-   ip route show
-   ```
-
-#### Apache Won't Start on Windows
-
-**Problem:** `httpd.exe -k start` fails
-
-**Solutions:**
-
-1. Check if port 80 is already in use:
-   ```cmd
-   netstat -ano | findstr :80
-   ```
-
-2. Review error logs:
-   ```
-   C:\Apache24\logs\error.log
-   ```
-
-3. Test configuration:
-   ```cmd
-   httpd.exe -t
-   ```
-
-4. Check Visual C++ Redistributable is installed
-
-### Network Diagnostic Commands
-
-#### On Raspberry Pi (Linux)
-
-```bash
-# Check network interfaces
-ip addr show
-
-# Check routing table
-ip route show
-
-# Test connectivity
-ping 192.168.1.1
-ping 192.168.1.143
-
-# Check open ports
-sudo netstat -tulpn
-
-# DNS resolution test
-nslookup google.com
-```
-
-#### On Windows 8
-
-```cmd
-# Check network configuration
-ipconfig /all
-
-# Test connectivity
-ping 192.168.1.1
-ping 192.168.1.142
-
-# Check listening ports
-netstat -ano
-
-# Flush DNS cache
-ipconfig /flushdns
-
-# Check Apache service status
-sc query Apache2.4
-```
-
----
-
-## Maintenance Tasks
-
-### Regular Maintenance Checklist
-
-#### Weekly
-- [ ] Check Apache access and error logs
-- [ ] Verify all services are running
-- [ ] Review network monitor logs
-- [ ] Update Raspberry Pi: `sudo apt update && sudo apt upgrade`
-
-#### Monthly
-- [ ] Review firewall rules
-- [ ] Check disk space on both machines
-- [ ] Backup Apache configuration
-- [ ] Review and rotate logs
-
-### Backup Important Files
-
-#### On Raspberry Pi
-
-```bash
-# Backup scripts
-tar -czf ~/backups/scripts-$(date +%Y%m%d).tar.gz ~/scripts/
-
-# Backup crontab
-crontab -l > ~/backups/crontab-$(date +%Y%m%d).txt
-```
-
-#### On Windows
-
-Backup these directories:
-- `C:\Apache24\conf\` (configuration)
-- `C:\Apache24\htdocs\` (website content)
-- `C:\Apache24\logs\` (logs if needed)
 
 ---
 
