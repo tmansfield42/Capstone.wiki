@@ -9,7 +9,7 @@ This is the hard-coded setup of devices and network configurations that we have 
 <h3>Network Topology</h3>
 <pre><code>┌─────────────────┐
 │     Router      │
-│   │
+│                 │
 │   Default GW    │
 └────────┬────────┘
          │
