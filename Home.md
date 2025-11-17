@@ -9,17 +9,13 @@
 
 </div>
 
-## Topic Statement
-[Topic Statement](https://github.com/tmansfield42/Capstone/wiki/Topic-Statement)
+## [Topic Statement](https://github.com/tmansfield42/Capstone/wiki/Topic-Statement)
 
 
 
 
-## Literature Review
-[Literature Review](https://github.com/tmansfield42/Capstone/wiki/Literature-Review)
+
+## [Literature Review](https://github.com/tmansfield42/Capstone/wiki/Literature-Review)
 
 
-
-## Methodology 
-
-[Methodology Draft](https://github.com/tmansfield42/Capstone/wiki/Methodology-Draft)
+## [Methodology](https://github.com/tmansfield42/Capstone/wiki/Methodology-Draft)
