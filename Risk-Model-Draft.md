@@ -52,7 +52,7 @@ The model is designed to support frameworks such as HIPAA, NIST CSF, and general
 
 * **HIPAA Layer** — modifies scores ±10–15% based on violations
 
-## Ports Risk Scoring (35%)
+## Ports Risk Scoring (30%)
 
 * **High-Risk Ports (critical)** = −10 to −20 each
     * 23 (Telnet)
