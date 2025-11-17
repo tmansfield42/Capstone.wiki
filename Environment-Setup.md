@@ -1,5 +1,7 @@
 <html><body>
 <!--StartFragment--><html><head></head><body><h1>Network Infrastructure &amp; Services Configuration Guide</h1>
+This is the hard-coded setup of devices and network configurations that we have **so far**. Information here will be expanded upon, modified and changed to work with larger networks and not just a single Win8 endpoint.
+
 <h2>Table of Contents</h2>
 <ol>
 <li><a href="#network-overview">Network Overview</a></li>
