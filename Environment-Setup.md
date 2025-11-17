@@ -68,7 +68,7 @@ sudo apt install nmap -y
 
 ```
 
-These scripts are fluffed up nmap scans that output json data which is used for risk calculation and report generation.
+These scripts are fluffed up nmap scans that output json data which is used for risk calculation.
 
 ```
 
