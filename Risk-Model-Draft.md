@@ -4,6 +4,8 @@ The model is designed to support frameworks such as HIPAA, NIST CSF, and general
 
 ### *This Risk Model is a work in progress corrected calculations and scaling subject to change as we proceed further*
 
+### *[Examples of Risk Model](https://github.com/tmansfield42/Capstone/wiki/Risk-Model-Examples)*
+
 ### Objectives
 
 * Provide a **repeatable, transparent scoring method** for small–medium business networks
