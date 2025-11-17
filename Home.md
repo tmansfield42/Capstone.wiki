@@ -20,6 +20,6 @@
 
 
 
-## Methodology Draft
+## Methodology 
 
 [Methodology Draft](https://github.com/tmansfield42/Capstone/wiki/Methodology-Draft)
