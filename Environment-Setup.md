@@ -67,11 +67,17 @@ sudo apt install nmap -y
 <h2>Custom Scripts</h2>
 
 ```
-this is where scripts on the raspberry pi will go
 
-
+These scripts are fluffed up nmap scans that output json data which is used for risk calculation and report generation.
 
 ```
+
+
+[start_scan.py](https://github.com/tmansfield42/Capstone/blob/main/Custom%20Scripts/start_scan.py)
+
+[read_results.py](https://github.com/tmansfield42/Capstone/blob/main/Custom%20Scripts/read_results.py)
+
+
 
 
 <hr>
