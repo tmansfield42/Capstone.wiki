@@ -83,8 +83,10 @@ Once all the risks are accounted for the Central Server will create an automated
 Here we will outline our risk model and how we calculate the final risk score
 
 
-### **Pretest:** <br>
-We will explain how we setup the mock environment used for testing the device. We will have set up vulnerabilities for the device to detect. 
+### **[Environment Setup](https://github.com/tmansfield42/Capstone/wiki/Environment-Setup):** <br>
+
+
+This is our environment setup, this contains important documentation of our mock setup to imitate a vulnerable environment. The objective of this is to outline a starting point where our raspberry pi can be placed in a network, flag vulnerable services, calculate risk score and generate a risk report.
 
 
 ### **Testing** <br>
