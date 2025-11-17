@@ -2,6 +2,7 @@
 This page contains the draft architecture and methodology for the Cyber Risk Scoring Model. The goal of this model is to translate raw network and device data collected by our Raspberry Pi scanning appliance into a standardized, compliance-friendly risk score suitable for cyber-insurance evaluations.
 The model is designed to support frameworks such as HIPAA, NIST CSF, and general best-practice controls.
 
+### *This Risk Model is a work in progress corrected calculations and scaling subject to change as we proceed further*
 
 ### Objectives
 
@@ -52,7 +53,9 @@ The model is designed to support frameworks such as HIPAA, NIST CSF, and general
 
 * **HIPAA Layer** — modifies scores ±10–15% based on violations
 
+
 ## Ports Risk Scoring (30%)
+
 
 * **High-Risk Ports (critical)** = −10 to −20 each
     * 23 (Telnet)
