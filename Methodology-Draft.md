@@ -79,7 +79,7 @@ Once all the risks are accounted for the Central Server will create an automated
 
 <br>
 
-### **Risk Model** <br>
+### **[Risk Model](https://github.com/tmansfield42/Capstone/wiki/Risk-Model-Draft)**  <br>
 Here we will outline our risk model and how we calculate the final risk score
 
 
