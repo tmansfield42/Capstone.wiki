@@ -2,22 +2,14 @@
 <!--StartFragment--><html><head></head><body><h1>Network Infrastructure &amp; Services Configuration Guide</h1>
 This is the hard-coded setup of devices and network configurations that we have **so far**. Information here will be expanded upon, modified and changed to work with larger networks and not just a single Win8 endpoint.
 
-<h2>Table of Contents</h2>
-<ol>
-<li><a href="#network-overview">Network Overview</a></li>
-<li><a href="#raspberry-pi---main-controller">Raspberry Pi - Main Controller</a></li>
-<li><a href="#windows-8-endpoint---web-server">Windows 8 Endpoint - Web Server</a></li>
-<li><a href="#router-configuration">Router Configuration</a></li>
-<li><a href="#useful-scripts">Useful Scripts</a></li>
-<li><a href="#troubleshooting">Troubleshooting</a></li>
-</ol>
+
 <hr>
 <h2>Network Overview</h2>
 <p>This documentation covers a simple home/lab network configuration with basic services.</p>
 <h3>Network Topology</h3>
 <pre><code>┌─────────────────┐
 │     Router      │
-│  (Open Network) │
+│   │
 │   Default GW    │
 └────────┬────────┘
          │
@@ -36,7 +28,7 @@ This is the hard-coded setup of devices and network configurations that we have 
 
 Component | IP Address | Role | Services
 -- | -- | -- | --
-Router | 192.168.1.1 (typical) | Gateway | DHCP, NAT
+Router | 192.168.1.1 | Gateway | DHCP, NAT
 Raspberry Pi | 192.168.1.142 | Network Controller | nmap, monitoring
 Windows 8 Machine | 192.168.1.143 | Web Server | Apache HTTP 2.4.23
 
