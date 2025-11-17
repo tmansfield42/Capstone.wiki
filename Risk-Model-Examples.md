@@ -1,0 +1,1 @@
+Here we will outline some examples of how the Risk Model might calculate a final risk score based on vulnerabilities and network stature 
