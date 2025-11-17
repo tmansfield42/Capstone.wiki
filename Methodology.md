@@ -89,5 +89,5 @@ Here we will outline our risk model and how we calculate the final risk score
 This is our environment setup, this contains important documentation of our mock setup to imitate a vulnerable environment. The objective of this is to outline a starting point where our raspberry pi can be placed in a network, flag vulnerable services, calculate risk score and generate a risk report.
 
 
-### **Testing** <br>
+### **[Testing](https://github.com/tmansfield42/Capstone/wiki/Testing)** <br>
 Here we will outline how we will test for false positives and ensuring accuracy for things like service detection and fingerprinting. Another mock test environment may be needed for this.  
