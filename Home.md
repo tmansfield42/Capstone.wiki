@@ -18,4 +18,4 @@
 ## [Literature Review](https://github.com/tmansfield42/Capstone/wiki/Literature-Review)
 
 
-## [Methodology](https://github.com/tmansfield42/Capstone/wiki/Methodology-Draft)
+## [Methodology](https://github.com/tmansfield42/Capstone/wiki/Methodology)
