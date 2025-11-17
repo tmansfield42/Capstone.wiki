@@ -77,6 +77,10 @@ These scripts are fluffed up nmap scans that output json data which is used for 
 
 [read_results.py](https://github.com/tmansfield42/Capstone/blob/main/Custom%20Scripts/read_results.py)
 
+[Risk Model](https://github.com/tmansfield42/Capstone/tree/main/Risk%20Model)
+
+[Draft Report](https://github.com/tmansfield42/Capstone/blob/main/scan_report_with_risks.pdf)
+
 
 
 
