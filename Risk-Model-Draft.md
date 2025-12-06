@@ -19,6 +19,17 @@ The model is designed to support frameworks such as HIPAA, NIST CSF, and general
 * Act as the backend for a dashboard
 
 
+| Risk Component / Sub-score        | Weight of Final Score | Scoring Rules / Notes |
+|----------------------------------|------------------------|------------------------|
+| **Ports Risk (Network Exposure)** | **30%** | - High-risk ports: −10 to −20 each (Telnet 23, FTP 21, RDP 3389, VNC 5900, SMB 445, NetBIOS 139, rlogin/rsh 512/513, exposed DB ports, SSH w/ password login) <br> - Medium-risk ports: −5 each (HTTP 80, mDNS, UPnP, SIP 5060, RTSP 554, printing 9100) <br> - Low-risk ports: −1 each <br> - Output normalized to 0–100 |
+| **Vulnerability Risk** | **25–30%** | - Critical vulns: −25 each (SMBv1, SSL/TLS 1.0, Telnet, FTP, unknown OS + high-risk ports, end-of-life OS) <br> - Medium vulns: −10 each (outdated SSH, outdated Apache/OpenSSH/PHP) <br> - Low vulns: −3 each <br> - Output normalized to 0–100 |
+| **Device Risk** | **15%** | - High-risk devices: −15 each (IP cameras, smart TVs, IoT hubs, unknown vendors, consumer routers, smart plugs, smart lights, thermostats) <br> - Critical-role devices w/ issues: double penalty (e.g., EMR servers, medical devices, printers) <br> - Low-risk devices: −2 each <br> - Output normalized to 0–100 |
+| **Network Hygiene Risk** | **15%** | - Flat network: −25 <br> - >15 broadcast/multicast devices: −10 <br> - DNS uses ISP resolver: −5 <br> - Duplicate hostnames: −3 <br> - UPnP enabled: −10 <br> - Output normalized to 0–100 |
+| **Behavioral Risk (Traffic/Logs)** | **10%** | - Critical anomalies: −20 each (cleartext passwords, brute force attempts, suspicious DNS, C2-like beaconing) <br> - Medium anomalies: −10 each (excessive ARP, strange ports, large SMB/FTP transfers) <br> - Low anomalies: −3 each (protocol weirdness, noisy mDNS) <br> - Output normalized to 0–100 |
+| **HIPAA Compliance Modifier** | **±0–20% adjustment** | - Major violations: −20% (unencrypted PHI traffic, exposed medical devices, no segmentation, legacy OS on PHI systems) <br> - Medium violations: −10% (outdated firmware, insecure DNS, no monitoring) <br> - Positive compliance: +5% to +10% for strong practices |
+
+
+
 # Categories of Risk to Measure
 
 * Network Exposure Risk (ports services vulnerabilities /services)
