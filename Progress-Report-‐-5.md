@@ -1,4 +1,4 @@
-### Environment Setup 
+### Progress Report 2: Environment Setup 
 
 Devices Configured:
 
