@@ -1,3 +1,5 @@
+###  Progress Report ‐ 2   Script Development
+
 This week focused on building out our experimental environment and beginning data collection script development.
 We began development on a very basic version of the script we will be using to collect data, parse nmap scripts and output results as a formatted JSON file to create the risk report. 
 
