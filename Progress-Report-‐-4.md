@@ -1,4 +1,4 @@
-## Progress Report - 3 Data Collection 
+## Progress Report 4: Data Collection 
 
 
 ### Week 3
