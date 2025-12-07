@@ -10,13 +10,7 @@ We began development on a very basic version of the script we will be using to c
 * Tested scripts against experimental environment
 
 
-We also started development of the testing environment <br>
-Experimental Environment Details: <br>
+[nmap parsing script](https://github.com/tmansfield42/Capstone/blob/main/Custom%20Scripts/read_results.py) <br>
+[nmap scan](https://github.com/tmansfield42/Capstone/blob/main/Custom%20Scripts/start_scan.py)
 
-* 1x Raspberry Pi 5 (16GB RAM) - Scanner/Probe
-* 1x Windows 10 Workstation - Test target with SMB shares
-* 1x Ubuntu Linux Server - Running Apache 2.4.49, OpenSSH 8.2
-* 1x TP-Link Managed Switch (8-port)
-* 1x Router configured with WPA2 and weak admin credentials
-
-
+Scripts are actively in development and will become more fleshed out and overhauled later into development 
