@@ -18,4 +18,4 @@
 ## [Methodology](https://github.com/tmansfield42/Capstone/wiki/Methodology)
 
 
-## Progress Report
+## [Progress Report](https://github.com/tmansfield42/Capstone/wiki/Progress-Reports)
