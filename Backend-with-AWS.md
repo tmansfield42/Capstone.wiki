@@ -217,3 +217,5 @@ Go to EC2 > Instances > Launch Instance
 - Subnet ```Public```
 - Security Group ```SG_ProbePoint```
 - Select **Launch Instance** 
+
+<img width="851" height="693" alt="image" src="https://github.com/user-attachments/assets/c8e84b69-8fc7-42e3-858e-5c541234ec00" />
