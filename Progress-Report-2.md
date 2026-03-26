@@ -25,10 +25,47 @@ source .venv/bin/activate
 ```
 - run ```sudo python3 main.py``` in the ProbePoint directory
 
-- allow 
+___
 
+**2 - Designing the backend**
 
+To make the backend before we had AWS, we created a simple python http server that accepts POST requests from our scanner. The scanner would produce .json files and then send POST requests to our python server. 
 
+Setting up the python server:
+
+- Install flask ```pip install flask requests```
+
+- Create ```server.py```
+
+```
+from flask import Flask, request, jsonify
+
+app = Flask(__name__)
+
+@app.route("/scan", methods=["POST"])
+def receive_scan():
+    data = request.get_json()
+
+    if not data:
+        return jsonify({"error": "No data received"}), 400
+
+    print("Data received:", data)
+
+    return jsonify({"status": "success"}), 200
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000, debug=True)
+```
+
+- Run the server ```python server.py```
+
+- Send POST request to the server with .json data
+
+```
+curl -X POST http://127.0.0.1:5000/scan \
+  -H "Content-Type: application/json" \
+  -d @scan_results_1.json
+```
 ___ 
 
 # Troubleshooting
