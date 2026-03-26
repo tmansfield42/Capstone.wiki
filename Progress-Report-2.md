@@ -66,6 +66,13 @@ curl -X POST http://127.0.0.1:5000/scan \
   -H "Content-Type: application/json" \
   -d @scan_results_1.json
 ```
+
+From here we could process the data using our NVD script and produce a .pdf using the same methods we used in Progress Report 2. 
+___
+
+# Next Steps
+
+From here, we are going to build the same infrastructure in AWS, where the processing and backend will be hosted in the cloud instead of on a local machine. We will utilize Lambda functions and API Gateway to make this happen. From that point onwards, we can shift our focus towards the Risk Model and honing in on finalizing the project!
 ___ 
 
 # Troubleshooting
