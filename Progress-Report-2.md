@@ -8,7 +8,24 @@ ___
 
 We switched our device to an Intel NUC and had to install kali linux to this machine. You can find Kali iso's on [this](https://www.kali.org/) page.
 
-Once Kali is installed 
+Once Kali is installed, we cloned this repo and began working on a temporary backend for the pi to communicate with.
+
+
+- Ensure all files from [ProbePoint Scripts](https://github.com/tmansfield42/Capstone/tree/main/probepoint) are saved to the local machine. 
+
+- Install PyYAML v6.0: ```pip install "PyYAML==6.0"```
+
+- ```main.py``` must be run in a venv sandbox environment. To do this follow these instructions:
+
+```
+sudo apt update
+sudo apt install -y python3-venv python3-pip
+python3 -m venv .venv
+source .venv/bin/activate
+```
+- run ```sudo python3 main.py``` in the ProbePoint directory
+
+- allow 
 
 
 
