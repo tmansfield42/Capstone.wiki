@@ -8,7 +8,7 @@
 
 <h2>1 - NVD API Integration (BackendFunctionTest)</h2>
 <p>We had a PowerShell script (<code>NVDAPIIntegration.ps1</code>) that previously handled CVE lookups. The problem was it expected a simplified flat JSON format that didn't match what the Pi actually POSTs. We converted the script to Python and rewrote the parser to correctly read the Pi's real output structure.</p>
-<p>The key structural mismatch that was breaking things:</p>
+
 
 
 <hr>
