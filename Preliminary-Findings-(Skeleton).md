@@ -4,7 +4,7 @@
 
 ## 1. Test Environment
 
-Our test network currently contains the scanning device which has been changing to an Intel NUC connected to the local network alongside a Windows 8 computer running vulnerable versions of Apache specifically ``version 2.4.2.3``. Along with this we have a Netgear consumer router acting as the gateway and we also have two IoT smart cameras setup. This setup mirrors what a real small business might look like, commodity hardware and default configurations, because our target users are cyber insurance underwriters evaluating small to midsize businesses.
+Our test network currently contains the scanning device which has been changing to an Intel NUC connected to the local network alongside a Windows 8 computer running vulnerable versions of Apache specifically ``version 2.4.23``. Along with this we have a Netgear consumer router acting as the gateway and we also have two IoT smart cameras setup. This setup mirrors what a real small business might look like, commodity hardware and default configurations, because our target users are cyber insurance underwriters evaluating small to midsize businesses.
 
 ## 2. Network Scanning & Data Collection
 
